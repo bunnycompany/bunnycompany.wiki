@@ -28,6 +28,11 @@ public gallery and search (August launch)
 There's already an image gallery on a secret domain, with fuzzy search and tag based search. Would love to expose that as long as I make sure there's no bad content in there first and that reporting images should be an easy click away.
 
 
+chatbots and personalities (mid August alpha test)
+-
+Using something like RWKV as a base, make a rudimentary character.ai clone that lets people talk to the models an unlimited amount. With the ultimate goal of being able to export this offline and them having permanent access to their virtual friends.
+
+
 tag based input interface to make it easier to use (tbd)
 -
 Refining the tags mentioned above and creating a good whitelist and randomizer function for people to have an easier time writing prompts
